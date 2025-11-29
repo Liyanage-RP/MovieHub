@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Movie Explorer</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<header>
+    <h1>Movie Explorer</h1>
+    <input type="text" id="searchInput" placeholder="Search movie..." />
+    <button onclick="searchMovies()">Search</button>
+    <button onclick="discoverMovie()">Discover Movie</button>
+</header>
+
+<h2 class="section-title">Search Results</h2>
+<div id="movieList" class="grid"></div>
+
+<h2 class="section-title">Top Rated Movies</h2>
+<div id="topRated" class="grid"></div>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>
